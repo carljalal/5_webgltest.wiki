@@ -1,1 +1,3 @@
-custom sidebar page!
+this is the sidebar!
+hello!
+enjoy!
